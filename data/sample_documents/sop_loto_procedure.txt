@@ -1,0 +1,164 @@
+STANDARD OPERATING PROCEDURE — SOP-MECH-012
+LOCKOUT/TAGOUT (LOTO) PROCEDURE FOR ROTATING EQUIPMENT
+================================================================
+Plant: Acme Petrochemical Complex — Vizag Refinery
+Department: Mechanical Maintenance
+Revision: 04 | Date: January 2024 | Approved by: Chief Engineer
+
+================================================================
+1. PURPOSE
+================================================================
+To establish a safe and uniform procedure for the isolation of energy
+sources during maintenance, repair, or servicing of rotating equipment
+(pumps, compressors, blowers, agitators, mixers) to prevent unexpected
+startup or release of stored energy.
+
+================================================================
+2. SCOPE
+================================================================
+This SOP applies to ALL rotating equipment maintenance activities in
+Units 1 through 6 of the Vizag Refinery Complex, including:
+- Centrifugal and reciprocating pumps
+- Compressors (centrifugal, reciprocating, screw)
+- Blowers and fans
+- Agitators and mixers
+- Turbines (steam and gas)
+
+================================================================
+3. DEFINITIONS
+================================================================
+3.1 LOCKOUT: Placement of a lock on an energy-isolating device to ensure
+    the device cannot be operated until the lock is removed.
+3.2 TAGOUT: Placement of a danger tag on an energy-isolating device to
+    indicate that the device shall not be operated.
+3.3 AFFECTED EMPLOYEE: Any person whose job requires working in an area
+    where energy control procedures are implemented.
+3.4 AUTHORIZED PERSON: A qualified person who implements LOTO procedures.
+3.5 ZERO ENERGY STATE: Condition where all energy sources are isolated
+    and stored energy has been safely dissipated.
+
+================================================================
+4. ENERGY SOURCES TO BE CONTROLLED
+================================================================
+4.1 Electrical energy (motor supply)
+4.2 Mechanical energy (rotating shafts, flywheels, springs)
+4.3 Hydraulic energy (oil systems, seal flush systems)
+4.4 Pneumatic energy (instrument air, control air)
+4.5 Thermal energy (hot fluids, steam tracing)
+4.6 Chemical energy (process fluids, catalyst)
+4.7 Gravitational energy (elevated equipment, suspended loads)
+
+================================================================
+5. PROCEDURE — STEP BY STEP
+================================================================
+
+STEP 1: PREPARATION
+□ Identify all energy sources for the specific equipment
+□ Review equipment P&ID and electrical single-line diagram
+□ Identify all isolation points (valves, breakers, switches)
+□ Obtain required work permit from Area Authority
+□ Notify all affected employees and the control room operator
+
+STEP 2: EQUIPMENT SHUTDOWN
+□ Shut down equipment using normal operating procedure
+□ Confirm with control room that shutdown is acknowledged
+□ Allow equipment to come to complete stop
+□ For pumps: Close discharge valve, then suction valve
+□ For compressors: Unload, then trip, then close block valves
+
+STEP 3: ISOLATION
+□ ELECTRICAL: Open circuit breaker, rack out breaker to TEST position
+□ ELECTRICAL: Apply personal lock and danger tag on breaker
+□ MECHANICAL: Close and lock suction/discharge block valves
+□ MECHANICAL: Apply chain locks and tags on all valves
+□ HYDRAULIC: Close and lock auxiliary oil system supply/return valves
+□ PNEUMATIC: Block and vent instrument air supply
+□ THERMAL: Close and lock steam tracing valves if applicable
+□ Tag all isolation points with LOTO tags showing:
+  - Name of authorized person
+  - Date and time of application
+  - Reason for lockout
+  - Expected duration
+
+STEP 4: STORED ENERGY DISSIPATION
+□ Verify motor cannot be started (attempt start from local panel)
+□ Drain process fluid from pump/compressor casing
+□ Depressurize equipment to atmospheric pressure
+□ Vent residual gas through approved vent system
+□ For hot equipment: Allow cooling to <50°C before opening
+□ Install blinds/spades at isolation points per blind list
+
+STEP 5: VERIFICATION (ZERO ENERGY STATE)
+□ Attempt to start equipment from control room — confirm NO response
+□ Check voltage at motor terminals with calibrated multimeter — confirm ZERO
+□ Check pressure gauges — confirm ZERO
+□ Check temperature — confirm safe working temperature
+□ Gas test if hydrocarbon service — confirm below 1% LEL
+
+STEP 6: WORK EXECUTION
+□ Only authorized and trained personnel may perform work
+□ Maintain continuous communication with control room
+□ If conditions change, STOP work and re-evaluate
+
+STEP 7: RESTORATION
+□ Remove all tools, materials, and temporary equipment
+□ Reinstall all guards and safety devices
+□ Remove blinds/spades and reinstall spool pieces
+□ Remove all personal locks in reverse order of application
+□ LAST lock removed by the person who applied it
+□ Notify control room that LOTO is cleared
+□ Follow equipment startup procedure (see relevant SOP)
+
+================================================================
+6. MULTI-PERSON LOCKOUT
+================================================================
+When multiple persons are working on the same equipment:
+6.1 Each authorized person shall apply their own personal lock
+6.2 A group lockbox may be used with one lock per person
+6.3 The equipment SHALL NOT be re-energized until ALL personal locks
+    are removed by their respective owners
+6.4 NO person shall remove another person's lock without written
+    authorization from the Plant Manager
+
+================================================================
+7. SHIFT CHANGEOVER
+================================================================
+7.1 When LOTO extends across shifts:
+    - Outgoing authorized person briefs incoming authorized person
+    - Incoming person applies their lock BEFORE outgoing person removes theirs
+    - Both persons verify isolation status at changeover
+    - Control room log entry made for each changeover
+
+================================================================
+8. EMERGENCY REMOVAL OF LOCKS
+================================================================
+8.1 If the authorized person is unavailable to remove their lock:
+    - Only the Plant Manager or designated deputy may authorize removal
+    - Written authorization required (Form LOTO-ER-01)
+    - Verification that the authorized person is not at the equipment
+    - Attempt to contact the authorized person by all available means
+    - Upon removal, notify the authorized person before next shift
+
+================================================================
+9. TRAINING AND COMPETENCY
+================================================================
+9.1 All maintenance personnel shall complete LOTO training annually
+9.2 Training records maintained by HR/Safety department
+9.3 Competency assessment includes practical demonstration
+9.4 New employees shall not perform LOTO without supervised training
+
+================================================================
+10. AUDIT AND REVIEW
+================================================================
+10.1 Monthly LOTO audit by Safety Department
+10.2 Any LOTO violation is a DISMISSIBLE OFFENSE
+10.3 This SOP to be reviewed annually or after any LOTO-related incident
+10.4 Records retained for minimum 5 years per OISD-GDN-206
+
+================================================================
+REFERENCES:
+- OISD Standard 154 (Work Permit System)
+- OSHA 29 CFR 1910.147 (Control of Hazardous Energy)
+- IS 14489 (Indian Standard for LOTO)
+- Factory Act 1948, Section 21 and Section 7A
+================================================================

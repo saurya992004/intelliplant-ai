@@ -1,0 +1,216 @@
+EQUIPMENT MASTER DATA — ACME PETROCHEMICAL COMPLEX
+Plant: Vizag Refinery Unit-4 | Last Updated: June 2024
+================================================================
+
+CENTRIFUGAL PUMP P-301A (CRUDE CHARGE PUMP)
+Tag Number: 301-P-001A
+Equipment Class: Rotating Equipment — Centrifugal Pump
+Manufacturer: Kirloskar Brothers Ltd.
+Model: KPD 200/26
+Serial Number: KBL-2019-045721
+Year of Installation: 2019
+Location: Unit-4, Area B, Ground Floor
+Process Service: Crude Oil Transfer (Desalter to Pre-Heat Train)
+Operating Parameters:
+  - Flow Rate: 450 m³/hr (design), 420 m³/hr (normal)
+  - Discharge Pressure: 28 kg/cm² (design), 25 kg/cm² (normal)
+  - Suction Pressure: 3.5 kg/cm²
+  - Temperature: 120°C
+  - Fluid: Crude Oil (specific gravity 0.85)
+  - Speed: 2960 RPM
+Motor:
+  - Manufacturer: ABB
+  - Rating: 315 kW, 6.6 kV, 3-phase
+  - Frame: M3BP 355
+Bearings:
+  - Drive End: SKF 6316 C3
+  - Non-Drive End: SKF 6314 C3
+  - Lubrication: Shell Turbo T68 oil bath
+Mechanical Seal: John Crane Type 2100 (upgraded July 2024)
+Criticality Rating: A (Critical — no installed spare in service)
+Spare Pump: P-301B (standby)
+Maintenance Strategy: Condition-Based Monitoring
+Vibration Limit: 7.1 mm/s (alarm), 11.2 mm/s (trip)
+Online Monitoring: Bently Nevada 3500 (installed July 2024)
+IBR Applicability: Not applicable (non-pressure-retaining)
+
+Maintenance History Summary:
+  - 2019: Installation and commissioning
+  - 2020: Annual overhaul (no issues)
+  - 2021: Bearing replacement (normal wear)
+  - 2022: Mechanical seal failure (process upset)
+  - 2023: Annual overhaul (coupling alignment corrected)
+  - Jan 2024: Bearing failure — moisture ingress (WO-2024-0847)
+  - Jul 2024: RECURRING bearing failure — moisture ingress (WO-2024-1342)
+  - ECR-2024-089: Bearing isolator retrofit approved for TA-2025
+
+================================================================
+
+CENTRIFUGAL PUMP P-301B (CRUDE CHARGE PUMP — STANDBY)
+Tag Number: 301-P-001B
+Equipment Class: Rotating Equipment — Centrifugal Pump
+Manufacturer: Kirloskar Brothers Ltd.
+Model: KPD 200/26
+Serial Number: KBL-2019-045722
+Year of Installation: 2019
+Location: Unit-4, Area B, Ground Floor
+Process Service: Crude Oil Transfer (Standby for P-301A)
+Operating Parameters: Same as P-301A
+Criticality Rating: B (Standby)
+Maintenance Strategy: Time-Based + Pre-Start Check
+VULNERABILITY ALERT: Same bearing housing design as P-301A.
+Subject to ECR-2024-089 retrofit scope.
+
+================================================================
+
+HEAT EXCHANGER E-405 (CRUDE PRE-HEATER)
+Tag Number: 405-E-001
+Equipment Class: Static Equipment — Shell & Tube Heat Exchanger
+Manufacturer: Godrej & Boyce Mfg. Co. Ltd.
+Model: BEM 800-6M (TEMA designation)
+Serial Number: GB-HE-2018-3347
+Year of Installation: 2018
+Location: Unit-4, Area C, Pipe Rack Level-2
+Process Service: Crude Oil Pre-Heating (using hot product return)
+Design Parameters:
+  Shell Side:
+    - Fluid: Hot Naphtha
+    - Design Pressure: 35 kg/cm²
+    - Design Temperature: 250°C
+    - Material: SA-516 Gr.70
+  Tube Side:
+    - Fluid: Crude Oil
+    - Design Pressure: 45 kg/cm²
+    - Design Temperature: 200°C
+    - Material: SA-179 (tubes), SA-266 Cl.2 (tubesheet)
+    - Number of Tubes: 284 (original), 272 effective (12 plugged as of Mar 2024)
+Tube Details:
+  - OD: 25.4 mm, Thickness: 2.11 mm (BWG 14)
+  - Length: 6000 mm, Pitch: 31.75 mm triangular
+IBR Registration: IBR/AP/2019/4521
+IBR Statutory Inspection Due: September 2025
+Criticality Rating: A (Critical — single unit, no standby)
+Maintenance Strategy: Time-Based Annual Inspection + Performance Monitoring
+Current Efficiency: 84% (post-cleaning March 2024)
+Efficiency Trend: Drops ~2% per month due to fouling — schedule cleaning when < 75%
+
+Maintenance History Summary:
+  - 2018: Installation and commissioning
+  - 2019: First annual inspection — satisfactory
+  - 2020: Tube bundle cleaning (chemical)
+  - 2021: 4 tubes plugged (wall thinning), gasket replaced
+  - 2022: Chemical cleaning + hydro-jetting
+  - 2023: Annual inspection — 8 tubes with >20% wall thinning monitored
+  - Mar 2024: 8 additional tubes plugged (total 12), cleaning, gasket replaced (WO-2024-0923)
+  - ALERT: At current plugging rate, tube bundle replacement needed by 2026
+
+================================================================
+
+PRESSURE RELIEF VALVE PSV-301 (HP SEPARATOR PROTECTION)
+Tag Number: 301-PSV-001
+Equipment Class: Safety Device — Pressure Relief Valve
+Manufacturer: Dresser (now Baker Hughes)
+Model: Consolidated 1900 Series
+Serial Number: DR-1900-2018-7789
+Year of Installation: 2018
+Location: Unit-4, Area B, HP Separator Overhead
+Process Service: HP Separator Overpressure Protection
+Set Pressure: 42 kg/cm²
+Design Pressure of Protected Equipment: 50 kg/cm²
+Fluid: Hydrocarbon Gas (mixed C1-C4)
+Orifice: "P" (effective area: 23.0 cm²)
+Body Material: SA-216 WCB
+Trim Material: 316 SS
+Inlet/Outlet: 4" × 6" (flanged)
+Regulatory Compliance:
+  - OISD Standard 117 (Pressure Relief)
+  - Factory Act Section 31
+  - IBR Regulation 387
+  - API 527 (Seat Tightness)
+Criticality Rating: S (Safety Critical — highest priority)
+Testing Frequency: Annual pop-test (OISD-117 Clause 5.3)
+Calibration Certificate: CAL/PSV/2024/0301
+
+Test History:
+  - 2019: Pop test — lifted at 42.5 kg/cm² — PASS
+  - 2020: Pop test — lifted at 42.8 kg/cm² — PASS
+  - 2021: Pop test — lifted at 43.0 kg/cm² — PASS (nozzle lapped)
+  - 2022: Pop test — lifted at 42.3 kg/cm² — PASS
+  - 2023: Pop test — lifted at 43.5 kg/cm² — PASS (spring adjusted)
+  - May 2024: Pop test — lifted at 43.2 kg/cm² — PASS (WO-2024-1156)
+  - Next test due: May 2025
+
+================================================================
+
+FIRED HEATER H-401 (ATMOSPHERIC DISTILLATION HEATER)
+Tag Number: 401-H-001
+Equipment Class: Static Equipment — Fired Heater (Process Furnace)
+Manufacturer: Thermax Limited
+Model: Custom Vertical Cylindrical
+Serial Number: THX-FH-2017-0892
+Year of Installation: 2017
+Location: Unit-4, Area D, Grade Level
+Process Service: Crude Oil Heating (final temperature to distillation column)
+Design Parameters:
+  - Duty: 45 MW thermal
+  - Inlet Temperature: 230°C
+  - Outlet Temperature: 365°C (COT — Coil Outlet Temperature)
+  - Flow: 450 m³/hr crude oil
+  - Fuel: Refinery Fuel Gas (RFG) + Fuel Oil backup
+  - Design Pressure (coils): 55 kg/cm²
+  - Design Temperature (coils): 450°C
+Tubes:
+  - Radiant Section: 36 tubes, SA-335 P5 (5Cr-0.5Mo), 114.3mm OD × 7.62mm WT
+  - Convection Section: 24 tubes, SA-213 T5, 88.9mm OD × 5.49mm WT
+  - Total Heating Surface: 820 m²
+Burners: 8 × Hamworthy low-NOx floor burners
+Stack: 45m height, equipped with CEMS (Continuous Emission Monitoring System)
+Safety Systems:
+  - Flame scanners (UV type) on all 8 burners
+  - High COT trip at 375°C (DCS)
+  - Low fuel gas pressure trip at 0.3 kg/cm²
+  - Combustion air failure trip
+  - Stack damper position interlock
+  - Emergency Steam-Out system
+IBR Registration: IBR/AP/2017/3892
+Criticality Rating: S (Safety Critical)
+Maintenance Strategy: RBI (Risk-Based Inspection) per API 580
+
+Inspection History:
+  - 2019: First tube thickness survey — all within limits
+  - 2020: Refractory inspection — minor repairs to radiant section floor
+  - 2021: Full RBI assessment — no high-risk findings
+  - 2022: Tube thickness survey — 2 radiant tubes at 85% remaining life
+  - 2023: Burner overhaul (4 of 8 burners), flame scanner replacement
+  - 2024: Annual stack emission test — NOx: 85 ppm (limit: 100 ppm) — COMPLIANT
+  - ALERT: Radiant tube replacement for 4 tubes scheduled in TA-2025
+
+================================================================
+
+COMPRESSOR C-501 (HYDROGEN RECYCLE COMPRESSOR)
+Tag Number: 501-C-001
+Equipment Class: Rotating Equipment — Reciprocating Compressor
+Manufacturer: Burckhardt Compression
+Model: Process Gas 2-Stage
+Serial Number: BC-2018-HRC-4401
+Year of Installation: 2018
+Location: Unit-4, Area E, Compressor House
+Process Service: Hydrogen Recycle in Hydrodesulphurisation (HDS) Unit
+Operating Parameters:
+  - Gas: Hydrogen (>95% purity)
+  - Suction Pressure: 35 kg/cm²
+  - Discharge Pressure: 85 kg/cm²
+  - Flow: 15,000 Nm³/hr
+  - Power: 2500 kW
+  - Speed: 327 RPM
+Driver: Synchronous Motor, WEG, 3000 kW, 11 kV
+Vibration Limits: 50 microns (alarm), 80 microns (trip)
+Criticality Rating: A (Critical — single unit)
+Maintenance Strategy: Condition-Based Monitoring
+Online Monitoring: Bently Nevada 3300XL (vibration + rod drop)
+
+Known Issues:
+  - Piston ring wear rate higher than OEM specification on Stage 2
+  - OEM recommends PTFE compound rings; site uses standard PEEK rings
+  - ECR-2023-045 raised to switch to OEM-recommended rings
+  - Status: APPROVED, implementation during TA-2025

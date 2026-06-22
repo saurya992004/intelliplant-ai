@@ -1,0 +1,201 @@
+OISD STANDARD 154 — SAFETY STANDARDS FOR WORK PERMIT SYSTEM
+(Oil Industry Safety Directorate, Ministry of Petroleum & Natural Gas, India)
+EXCERPTS FOR REFERENCE — Version 2020 (Amended)
+
+================================================================
+1. SCOPE AND APPLICABILITY
+================================================================
+
+1.1 This standard prescribes the minimum requirements for a Work Permit
+    System in petroleum refineries, oil & gas processing plants, petrochemical
+    complexes, and cross-country pipelines.
+
+1.2 The Work Permit System is a formal written system used to control
+    certain types of work that are identified as potentially hazardous.
+
+1.3 Applicability: All OISD member organizations including refineries,
+    marketing installations, gas processing plants, petrochemical plants,
+    pipeline installations, and LPG/LNG terminals.
+
+================================================================
+2. TYPES OF WORK PERMITS
+================================================================
+
+2.1 HOT WORK PERMIT
+    Required for any work involving sources of ignition including:
+    - Welding (gas or arc)
+    - Cutting (gas or mechanical producing sparks)
+    - Grinding
+    - Use of non-flame-proof electrical equipment
+    - Any operation capable of producing ignition in a hazardous area
+    
+    Validity: Maximum 8 hours (shift-based)
+    Gas test: Mandatory before commencement and every 2 hours
+    LEL limit: Below 1% for hot work commencement
+
+2.2 COLD WORK PERMIT
+    Required for work that does not involve ignition sources but where
+    hazards exist:
+    - Equipment opening
+    - Scaffolding erection
+    - Painting in process areas
+    - Insulation removal/application
+    
+    Validity: Maximum 1 shift
+
+2.3 CONFINED SPACE ENTRY PERMIT
+    Required for entry into any enclosed or partially enclosed space:
+    - Vessels, tanks, columns
+    - Pits, trenches deeper than 1.2 meters
+    - Double-walled structures
+    
+    Mandatory requirements:
+    - Oxygen level: 19.5% to 23%
+    - Combustible gas: Below 1% LEL
+    - Toxic gas (H2S): Below 10 ppm
+    - Continuous gas monitoring during entry
+    - Rescue team on standby
+    - Communication system established
+
+2.4 ELECTRICAL WORK PERMIT
+    Required for work on electrical systems above 250V:
+    - Switching operations
+    - Cable jointing
+    - Transformer maintenance
+    - Motor/switchgear maintenance
+    
+    Mandatory: LOTO (Lock Out Tag Out) procedure compliance
+
+2.5 EXCAVATION PERMIT
+    Required for any digging or ground-breaking activity:
+    - Depth exceeding 30 cm in process areas
+    - Any depth near underground utilities
+    
+    Mandatory: Underground utility survey, cable/pipe location
+
+================================================================
+3. PERMIT AUTHORIZATION AND RESPONSIBILITIES
+================================================================
+
+3.1 PERMIT ISSUER (Area Authority):
+    - Must be a designated competent person
+    - Responsible for ensuring area is safe for work
+    - Must verify gas test results before signing
+    - Must verify LOTO implementation where applicable
+    - Must inspect the work site before issuing permit
+
+3.2 PERMIT RECEIVER (Executing Authority):
+    - Must be trained and competent for the specific work
+    - Must understand the hazards and precautions
+    - Must ensure all safety equipment is available
+    - Must stop work if conditions change
+
+3.3 GAS TESTER:
+    - Must be certified and trained in gas detection
+    - Must use calibrated equipment (calibration within 6 months)
+    - Must record readings on permit form
+
+================================================================
+4. SIMULTANEOUS OPERATIONS (SIMOPS) CONTROL
+================================================================
+
+4.1 When multiple work permits are active in the same area, the
+    following additional controls apply:
+
+4.2 CONFLICT MATRIX: A conflict matrix shall be maintained showing
+    incompatible simultaneous operations, including:
+    - Hot work SHALL NOT be performed within 15 meters of open
+      hydrocarbon systems
+    - Confined space entry SHALL NOT be performed during adjacent
+      hot work without additional precautions
+    - Electrical isolation SHALL be coordinated when multiple
+      trades work on interconnected systems
+
+4.3 CENTRAL PERMIT BOARD: All active permits shall be displayed on
+    a central permit board in the control room, showing:
+    - Permit number, type, and location
+    - Duration and validity
+    - Name of issuer and receiver
+    - Status (active, suspended, closed)
+
+4.4 CROSS-REFERENCE: Each permit shall cross-reference all other
+    active permits in the same fire zone.
+
+================================================================
+5. SAFETY PRECAUTIONS BY WORK TYPE
+================================================================
+
+5.1 PRE-WORK SAFETY CHECKS:
+    □ Area classification verified (Zone 0, 1, or 2)
+    □ Gas test completed and recorded
+    □ Fire extinguisher available (minimum 2 × 9kg DCP)
+    □ Fire water hose charged and accessible
+    □ Wind direction checked (wind sock visible)
+    □ Emergency escape route identified
+    □ Communication system verified
+    □ Personal Protective Equipment verified
+    □ First aid kit available
+    □ Material Safety Data Sheets (MSDS) available for chemicals
+
+5.2 ADDITIONAL PRECAUTIONS FOR ELEVATED WORK (>2 meters):
+    □ Scaffolding inspected and tagged (green tag current)
+    □ Full body harness with double lanyard
+    □ Tool tethering for work above operating equipment
+    □ Barricading below work area
+
+================================================================
+6. EMERGENCY PROCEDURES
+================================================================
+
+6.1 In case of gas alarm, siren, or emergency:
+    - ALL work permits are AUTOMATICALLY SUSPENDED
+    - All workers must proceed to designated muster point
+    - No work shall resume until Area Authority re-validates conditions
+    - Fresh gas test mandatory before permit revalidation
+
+6.2 INCIDENT REPORTING:
+    - Any near-miss during permitted work must be reported within 4 hours
+    - Incident investigation to be completed within 48 hours
+    - Permit system review mandatory after any Lost Time Injury (LTI)
+
+================================================================
+7. COMPLIANCE AND AUDIT
+================================================================
+
+7.1 Internal audit of work permit system: Minimum quarterly
+7.2 External audit: Annually by OISD-approved auditor
+7.3 Permit retention: All closed permits retained for minimum 5 years
+7.4 Digital records: Where electronic permit systems are used, they
+    must comply with OISD-GDN-206 for electronic records
+
+NON-COMPLIANCE PENALTIES:
+Violations of OISD-154 may result in:
+- Show cause notice from OISD
+- Restriction of operations
+- Enhanced insurance premiums
+- Regulatory action under Factories Act, 1948
+
+================================================================
+FACTORY ACT 1948 — RELEVANT SECTIONS
+================================================================
+
+Section 7A: General duties of occupier
+- Ensure health and safety of all persons at work
+- Provide safe systems of work
+- Maintain plant in safe condition
+
+Section 21: Fencing of machinery
+- Every dangerous part of machinery shall be securely fenced
+
+Section 31: Pressure plant safety
+- Pressure vessels shall be maintained, inspected, and certified
+- Relief devices shall be tested per schedule
+
+Section 36: Precautions against dangerous fumes
+- Adequate precautions for work in confined spaces
+- No person shall enter unless certified safe by competent person
+
+Section 38: Precautions in case of fire
+- Every factory shall be equipped with adequate fire-fighting equipment
+- Fire exits shall be clearly marked and unobstructed
+- Fire drills shall be conducted every 6 months

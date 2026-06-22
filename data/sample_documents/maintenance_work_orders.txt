@@ -1,0 +1,177 @@
+MAINTENANCE WORK ORDER LOG — ACME PETROCHEMICAL COMPLEX
+Plant: Vizag Refinery Unit-4 | Department: Mechanical Maintenance
+================================================================
+
+WORK ORDER: WO-2024-0847
+Date: 15-Jan-2024
+Equipment: Centrifugal Pump P-301A (Crude Charge Pump)
+Tag Number: 301-P-001A
+Location: Unit-4, Area B, Ground Floor
+Priority: HIGH
+Type: Corrective Maintenance
+
+DESCRIPTION:
+Pump P-301A reported excessive vibration (12.5 mm/s) during routine patrol.
+Bearing temperature elevated to 92°C (normal operating range: 55-70°C).
+Process operator noted unusual noise from the drive end bearing housing.
+
+ROOT CAUSE ANALYSIS:
+1. Drive-end bearing (SKF 6316) found with inner race spalling
+2. Coupling misalignment detected: 0.15mm offset (tolerance: 0.05mm)
+3. Lubrication analysis showed moisture contamination in oil (1200 ppm, limit: 200 ppm)
+4. Root cause: Seal failure on bearing housing allowed rainwater ingress during monsoon season
+
+ACTIONS TAKEN:
+1. Pump isolated and locked out per LOTO procedure SOP-MECH-012
+2. Both DE and NDE bearings replaced (SKF 6316 and SKF 6314)
+3. Mechanical seal replaced with upgraded model (John Crane Type 2100)
+4. Coupling realigned using laser alignment tool (final offset: 0.02mm)
+5. Oil flushed and replaced with Shell Turbo T68
+6. Weather protection cover installed over bearing housing
+
+PARTS USED:
+- SKF 6316 C3 bearing (Qty: 1) — Store Issue No. SI-2024-1847
+- SKF 6314 C3 bearing (Qty: 1) — Store Issue No. SI-2024-1848
+- John Crane 2100 mechanical seal (Qty: 1) — PO-2024-0234
+- Shell Turbo T68 oil (20L) — Store Issue No. SI-2024-1849
+- Gasket set for bearing housing (Qty: 1) — Store Issue No. SI-2024-1850
+
+DOWNTIME: 18 hours (06:00 AM Jan 15 to 00:00 AM Jan 16)
+COST: ₹2,85,000 (parts) + ₹45,000 (labor) = ₹3,30,000
+
+RECOMMENDATIONS:
+1. Add P-301A bearings to quarterly vibration monitoring schedule
+2. Install moisture sensor on bearing housing oil reservoir
+3. Review seal specification for all pumps in monsoon-exposed areas
+4. Schedule coupling alignment check during next planned turnaround
+
+Completed by: R. Krishnamurthy (Mechanical Engineer)
+Approved by: S. Venkatesh (Maintenance Superintendent)
+
+================================================================
+
+WORK ORDER: WO-2024-0923
+Date: 08-Mar-2024
+Equipment: Heat Exchanger E-405 (Crude Pre-Heater)
+Tag Number: 405-E-001
+Location: Unit-4, Area C, Pipe Rack Level-2
+Priority: MEDIUM
+Type: Preventive Maintenance
+
+DESCRIPTION:
+Scheduled tube bundle inspection as per Annual Maintenance Plan.
+Last inspection: March 2023 (WO-2023-0756).
+Heat transfer efficiency has dropped from 87% to 71% over the past 6 months.
+
+FINDINGS:
+1. 12 out of 284 tubes found with wall thinning >30% (ultrasonic testing)
+2. 4 tubes plugged from previous maintenance cycle
+3. Shell-side fouling (approximately 3mm deposit on baffle plates)
+4. Tube sheet gasket showing early deterioration
+
+ACTIONS TAKEN:
+1. Plugged 8 additional tubes with taper plugs (total plugged: 12 of 284)
+2. Chemical cleaning of shell side using Nalco EC6500A descalant
+3. Hydro-jetting of tube bundle at 250 bar
+4. Replaced tube sheet gasket (Flexitallic spiral wound, 316SS/graphite)
+5. Hydrostatic test performed at 45 bar — PASSED
+6. Heat transfer efficiency post-maintenance: 84%
+
+COMPLIANCE NOTE:
+This heat exchanger operates under OISD Standard 154 (Work Permit System)
+and requires hot work permit when welding in the vicinity.
+IBR registration number: IBR/AP/2019/4521
+Next statutory inspection due: September 2025
+
+Completed by: M. Srinivas (Inspection Engineer)
+Approved by: S. Venkatesh (Maintenance Superintendent)
+
+================================================================
+
+WORK ORDER: WO-2024-1156
+Date: 22-May-2024
+Equipment: Pressure Relief Valve PSV-301 (HP Separator)
+Tag Number: 301-PSV-001
+Location: Unit-4, Area B, HP Separator Overhead
+Priority: CRITICAL
+Type: Statutory Inspection
+
+DESCRIPTION:
+Annual pop-test and recertification as per OISD-117 and Factory Act requirements.
+Set pressure: 42 kg/cm² | Design pressure: 50 kg/cm²
+
+TEST RESULTS:
+1. Pop test conducted on bench: Valve lifted at 43.2 kg/cm² (within +3% tolerance)
+2. Reseat pressure: 40.5 kg/cm² (within acceptable range)
+3. Seat leakage test: PASSED (zero bubble at 90% set pressure)
+4. Spring condition: Satisfactory
+5. Bellows integrity: Satisfactory (helium leak test passed)
+
+ACTIONS TAKEN:
+1. Valve body inspected — no corrosion or erosion damage
+2. Disc and nozzle lapped to restore seating surface
+3. Spring height adjusted to achieve correct set pressure
+4. New bonnet gasket installed
+5. Valve reinstalled and leak-tested in situ
+6. Certification tag updated with new test date
+
+REGULATORY COMPLIANCE:
+- OISD Standard 117 Clause 5.3: Annual pop-test — COMPLIANT
+- Factory Act Section 31: Pressure vessel safety — COMPLIANT
+- IBR Regulation 387: Relief valve testing — COMPLIANT
+- Next test due: May 2025
+
+CALIBRATION CERTIFICATE: CAL/PSV/2024/0301
+Test Equipment: Haskel pneumatic test bench (Cal ID: HAS-001, Cal due: Dec 2024)
+
+Completed by: K. Ramesh (Safety Inspector)
+Approved by: P. Subramaniam (Chief Inspector)
+
+================================================================
+
+WORK ORDER: WO-2024-1342
+Date: 10-Jul-2024
+Equipment: Centrifugal Pump P-301A (Crude Charge Pump)
+Tag Number: 301-P-001A
+Location: Unit-4, Area B, Ground Floor
+Priority: HIGH
+Type: Corrective Maintenance
+
+DESCRIPTION:
+RECURRING FAILURE — Pump P-301A again showing elevated vibration (9.8 mm/s)
+and bearing temperature rise (85°C). This is the SECOND failure in 6 months
+(previous failure: WO-2024-0847, January 2024).
+
+ROOT CAUSE ANALYSIS (EXTENDED):
+1. Vibration analysis confirmed bearing defect frequency at drive end
+2. Oil analysis: Moisture content 800 ppm (limit: 200 ppm)
+3. Investigation revealed the weather protection cover installed in January
+   was dislodged during Cyclone Remal (May 2024)
+4. SYSTEMIC ROOT CAUSE: The bearing housing design on P-301A series pumps
+   has an inherent vulnerability to moisture ingress. The labyrinth seal
+   design is inadequate for outdoor tropical installations.
+
+CORRECTIVE ACTIONS:
+1. Bearings replaced (same as WO-2024-0847)
+2. Upgraded from labyrinth seal to INPRO VBX bearing isolator
+3. Installed continuous online vibration monitor (Bently Nevada 3500)
+4. Added bearing temperature RTD connected to DCS alarm at 75°C
+
+PREVENTIVE ACTIONS (FLEET-WIDE):
+1. ** ENGINEERING CHANGE REQUEST ECR-2024-089 raised **
+2. All P-301 series pumps (P-301A, P-301B, P-302A, P-302B) to be
+   retrofitted with INPRO VBX bearing isolators during next turnaround
+3. Added to Turnaround-2025 scope (TA-2025, scheduled October 2025)
+4. Estimated cost for fleet retrofit: ₹12,50,000
+
+FAILURE PATTERN ALERT:
+This pump has now failed TWICE in 6 months with the same failure mode.
+Maintenance Intelligence should flag P-301 series for systematic
+bearing protection upgrade. Similar pumps in Unit-3 and Unit-5
+should be assessed for the same vulnerability.
+
+DOWNTIME: 14 hours
+COST: ₹4,85,000 (including online monitoring installation)
+
+Completed by: R. Krishnamurthy (Mechanical Engineer)
+Approved by: S. Venkatesh (Maintenance Superintendent)

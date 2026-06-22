@@ -1,0 +1,152 @@
+INCIDENT & NEAR-MISS REPORT LOG — ACME PETROCHEMICAL COMPLEX
+Plant: Vizag Refinery | Department: HSE (Health, Safety & Environment)
+================================================================
+
+INCIDENT REPORT: IR-2024-018
+Date: 28-Feb-2024
+Category: NEAR-MISS (High Potential)
+Location: Unit-4, Area B, Pump House
+Severity: POTENTIAL FATALITY
+
+DESCRIPTION:
+During routine maintenance on Pump P-302A, the maintenance technician
+discovered that the motor circuit breaker was in the CLOSED position
+despite LOTO tags being displayed. Investigation revealed that an
+electrical technician from a different crew had CLOSED the breaker
+while troubleshooting an unrelated motor control centre (MCC) fault
+in the same MCC room, without checking the active LOTO register.
+
+The pump shaft was being manually rotated for coupling inspection
+at the time. Had the breaker been energised remotely from the
+control room, the maintenance crew (2 persons) would have been
+at severe risk of injury from rotating equipment.
+
+ROOT CAUSE:
+1. Electrical technician did not check the LOTO register board
+2. LOTO tags were placed on the breaker but not at the MCC feeder panel
+3. Breaker position was not verified after LOTO application
+4. No physical lock was applied — only tags (violation of SOP-MECH-012)
+
+CORRECTIVE ACTIONS:
+1. Both crews counselled; electrical technician given formal warning
+2. Additional LOTO lock applied at MCC feeder level (not just breaker)
+3. Mandatory LOTO refresher training for all maintenance personnel
+4. LOTO audit frequency increased from monthly to fortnightly
+5. Engineering study initiated for breaker position feedback to DCS
+
+LESSONS LEARNED:
+- Tags alone are NOT sufficient — physical locks are MANDATORY
+- LOTO isolation must cover ALL energy control points, including upstream
+- Cross-crew communication must be verified during SIMOPS
+- The 2-minute time saving of skipping a lock can cost a life
+
+================================================================
+
+INCIDENT REPORT: IR-2024-032
+Date: 15-Apr-2024
+Category: FIRST AID CASE
+Location: Unit-4, Area D, Fired Heater H-401 Platform
+Severity: MINOR INJURY
+
+DESCRIPTION:
+Operator suffered minor burn (second degree, 3 cm² area) on left forearm
+while collecting tube skin temperature readings on Heater H-401 convection
+section. The operator's sleeve touched an uninsulated pipe support bracket
+at approximately 180°C.
+
+ROOT CAUSE:
+1. Missing insulation on pipe support bracket (known deficiency)
+2. Insulation repair was on maintenance backlog since November 2023
+3. Operator not wearing flame-resistant (FR) sleeve protection
+4. Inadequate barricading around high-temperature surfaces
+
+CORRECTIVE ACTIONS:
+1. Immediate insulation of all exposed high-temperature surfaces on H-401
+2. Insulation integrity survey of all fired heaters in Units 1-6
+3. FR sleeve protectors issued to all operators performing heater rounds
+4. Work order raised for comprehensive H-401 insulation restoration (WO-2024-1089)
+5. Insulation backlog items escalated to priority list
+
+================================================================
+
+INCIDENT REPORT: IR-2024-045
+Date: 12-Jun-2024
+Category: NEAR-MISS (Significant)
+Location: Unit-4, Area B, HP Separator Area
+Severity: POTENTIAL FIRE/EXPLOSION
+
+DESCRIPTION:
+During a planned hot work activity (grinding on pipe support near HP
+Separator V-301), the gas detector alarm activated indicating 15% LEL
+at the work location. Work was immediately stopped per OISD-154 protocol.
+
+Investigation found that a small hydrocarbon leak had developed on the
+flange joint of the HP Separator drain valve (1" globe valve, Tag: 301-XV-015).
+The leak had started approximately 30 minutes before the hot work commenced
+but was not detected during the pre-work gas test because:
+1. The leak developed AFTER the initial gas test
+2. Wind direction shifted, carrying vapours toward the work area
+3. The leaking valve was 8 meters from the work point (within OISD-154
+   minimum distance of 15 meters for hot work)
+
+ROOT CAUSE:
+1. Drain valve gasket deterioration (graphite spiral wound gasket aged 5+ years)
+2. Gas test timing did not account for changing conditions
+3. No continuous gas monitoring was deployed at the hot work location
+   (only pre-work and 2-hourly checks as per minimum OISD-154 requirement)
+
+CORRECTIVE ACTIONS:
+1. Leak repaired immediately — gasket replaced under cold work permit
+2. POLICY CHANGE: Continuous portable gas monitors now MANDATORY for
+   all hot work within 30 meters of hydrocarbon equipment (exceeds
+   OISD-154 requirement of 15 meters)
+3. All flange gaskets >5 years old in HP service to be replaced in TA-2025
+4. Gas test frequency increased to continuous monitoring for hot work
+5. Vendor evaluation initiated for fixed LEL monitors in high-risk areas
+
+COMPLIANCE IMPACT:
+This incident triggered a review of compliance with OISD-154 Section 4
+(Simultaneous Operations Control). The investigation found that the
+existing hot work permit did not cross-reference the drain valve
+maintenance history, which had shown 2 previous minor leaks in 2022.
+
+SYSTEMIC RECOMMENDATION:
+An AI system that cross-references active work permits against equipment
+maintenance history and known leak points could have flagged this risk
+BEFORE the hot work permit was issued.
+
+================================================================
+
+INCIDENT REPORT: IR-2024-061
+Date: 05-Aug-2024
+Category: ENVIRONMENTAL RELEASE
+Location: Unit-4, Area C, Cooling Water System
+Severity: MODERATE (Reportable to CPCB)
+
+DESCRIPTION:
+Cooling water discharge to the outfall showed chromium concentration of
+0.28 mg/L against the consent limit of 0.1 mg/L (Central Pollution
+Control Board standard). The exceedance was detected by the online
+water quality analyser and confirmed by laboratory analysis.
+
+ROOT CAUSE:
+1. Chromate-based corrosion inhibitor dosing pump malfunction
+2. Over-dosing occurred for approximately 6 hours before detection
+3. The dosing pump (metering type) had a stuck check valve causing
+   intermittent over-delivery
+4. The alarm setpoint on the online analyser was set at 0.2 mg/L
+   (too close to the 0.1 mg/L limit, not providing adequate response time)
+
+CORRECTIVE ACTIONS:
+1. Dosing pump repaired — check valve replaced
+2. Alarm setpoint lowered to 0.08 mg/L (provides early warning)
+3. Standby dosing pump commissioned
+4. Evaluation of non-chromate corrosion inhibitor alternatives initiated
+5. Incident reported to APPCB (Andhra Pradesh Pollution Control Board)
+6. Root cause analysis shared with Environment Department
+
+REGULATORY COMPLIANCE:
+- Water (Prevention and Control of Pollution) Act, 1974
+- CPCB Consent to Operate conditions — potential violation
+- Environmental clearance conditions — review required
+- OISD compliance not directly applicable but recorded for completeness

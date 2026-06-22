@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IntelliPlant AI: Unified Asset Brain</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#0b1326",
+                        "secondary": "#4edea3",
+                        "tertiary-container": "#9a9dff",
+                        "on-tertiary-fixed": "#07006c",
+                        "primary": "#4cd7f6",
+                        "on-background": "#dae2fd",
+                        "secondary-fixed-dim": "#4edea3",
+                        "on-tertiary": "#1000a9",
+                        "surface-container": "#171f33",
+                        "on-primary": "#003640",
+                        "outline-variant": "#3d494c",
+                        "error": "#ffb4ab",
+                        "surface-tint": "#4cd7f6",
+                        "on-primary-fixed": "#001f26",
+                        "error-container": "#93000a",
+                        "surface-container-highest": "#2d3449",
+                        "surface-variant": "#2d3449",
+                        "surface-dim": "#0b1326",
+                        "on-error-container": "#ffdad6",
+                        "inverse-primary": "#00687a",
+                        "on-secondary-fixed-variant": "#005236",
+                        "surface-container-high": "#222a3d",
+                        "primary-fixed-dim": "#4cd7f6",
+                        "outline": "#869397",
+                        "surface-container-low": "#131b2e",
+                        "surface": "#0b1326",
+                        "surface-bright": "#31394d",
+                        "tertiary": "#c0c1ff",
+                        "secondary-fixed": "#6ffbbe",
+                        "secondary-container": "#00a572",
+                        "on-secondary": "#003824",
+                        "inverse-on-surface": "#283044",
+                        "on-secondary-container": "#00311f",
+                        "on-surface": "#dae2fd",
+                        "on-primary-container": "#00424f",
+                        "surface-container-lowest": "#060e20",
+                        "on-tertiary-container": "#211cb4",
+                        "inverse-surface": "#dae2fd",
+                        "primary-fixed": "#acedff",
+                        "on-primary-fixed-variant": "#004e5c",
+                        "primary-container": "#06b6d4",
+                        "on-tertiary-fixed-variant": "#2f2ebe",
+                        "on-surface-variant": "#bcc9cd",
+                        "on-secondary-fixed": "#002113",
+                        "tertiary-fixed": "#e1e0ff",
+                        "on-error": "#690005",
+                        "tertiary-fixed-dim": "#c0c1ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1440px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "margin-desktop": "32px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "label-mono": ["JetBrains Mono"],
+                        "headline-lg": ["Geist"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-mono": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .glass-card {
+            background: rgba(30, 27, 75, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass-modal {
+            background: rgba(30, 27, 75, 0.6);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid transparent;
+            background-image: linear-gradient(rgba(30, 27, 75, 0.6), rgba(30, 27, 75, 0.6)), linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0) 100%);
+            background-origin: border-box;
+            background-clip: content-box, border-box;
+        }
+
+        .glow-cyan {
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.3);
+        }
+        
+        .terminal-panel {
+            background-color: #0b0e14;
+        }
+
+        /* Custom scrollbar for terminal */
+        .terminal-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .terminal-scroll::-webkit-scrollbar-track {
+            background: #0b0e14; 
+        }
+        .terminal-scroll::-webkit-scrollbar-thumb {
+            background: theme('colors.surface-variant'); 
+            border-radius: theme('borderRadius.full');
+        }
+        .terminal-scroll::-webkit-scrollbar-thumb:hover {
+            background: theme('colors.outline'); 
+        }
+    </style>
+</head>
+<body class="bg-[#0b1326] flex h-screen overflow-hidden text-on-background selection:bg-primary/30">
+<!-- SideNavBar -->
+<nav class="h-screen w-64 fixed left-0 top-0 bg-surface-container-lowest/40 backdrop-blur-xl border-r border-white/10 shadow-2xl flex flex-col h-full py-8 z-50">
+<div class="px-6 mb-10 flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary/20 border border-primary/30 flex items-center justify-center glow-cyan">
+<span class="material-symbols-outlined text-primary font-display-lg text-[24px]">hub</span>
+</div>
+<div>
+<h1 class="font-display-lg text-[20px] font-bold text-primary tracking-tight leading-tight">IntelliPlant AI</h1>
+<p class="font-label-sm text-on-surface-variant">Enterprise Hub</p>
+</div>
+</div>
+<div class="flex-1 px-4 space-y-2">
+<!-- Active Tab -->
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-primary font-bold border-l-4 border-primary bg-primary/10 transition-all duration-300" href="index.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<span class="font-body-md text-[14px]">Knowledge Copilot</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-all duration-300 active:scale-95 border-l-4 border-transparent" href="graph.html">
+<span class="material-symbols-outlined">hub</span>
+<span class="font-body-md text-[14px]">Knowledge Graph</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-all duration-300 active:scale-95 border-l-4 border-transparent" href="maintenance.html">
+<span class="material-symbols-outlined">engineering</span>
+<span class="font-body-md text-[14px]">Maintenance Intelligence</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-all duration-300 active:scale-95 border-l-4 border-transparent" href="#">
+<span class="material-symbols-outlined">fact_check</span>
+<span class="font-body-md text-[14px]">Compliance Audit</span>
+</a>
+</div>
+<div class="px-4 mt-auto space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-all duration-300 active:scale-95" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-[14px]">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/20 transition-all duration-300 active:scale-95" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-body-md text-[14px]">Support</span>
+</a>
+<!-- User Profile Snippet in Sidebar for context -->
+<div class="mt-6 pt-6 border-t border-white/5 flex items-center gap-3 px-2">
+<img class="w-10 h-10 rounded-full object-cover border border-outline-variant" data-alt="A professional corporate headshot of a technical engineer in a dark, high-tech industrial setting. The lighting is dramatic, with subtle cool cyan rim lighting highlighting their profile against a dark slate background. The aesthetic is modern enterprise, conveying expertise and authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAW8AWR7kDaQ2L_uSpXqPwEJKeIdVuC_thXubeBLYfcblC8mwrgpto75gvHrPrqbtXcGOEFNP_fktp8Ofi49iqHaOP19yo-wVOLtHxLIa8tEAV7F1gCFV5Y0sjmKL_awLFr-9ucc4BKF28ceawlLX30YyAcJGjvvhiEJojCz4h9tXwvBL1Lswv5yjzm1rWYWCWACQwu3gKx4BOiGxVffu2V07XtnihYPlMqJ1hlPN6gfe4zv7AiW6oInBANZ0oEWP40UF1S1afvKUIs"/>
+<div class="flex-1 min-w-0">
+<p class="font-body-md text-[14px] text-on-surface truncate">J. Doe</p>
+<p class="font-label-sm text-on-surface-variant truncate">Lead Engineer</p>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Viewport -->
+<main class="ml-64 flex-1 flex flex-col h-screen relative">
+<!-- Abstract Background -->
+<div class="absolute inset-0 w-full h-full z-0 pointer-events-none opacity-40">
+<div class="absolute top-[-20%] left-[-10%] w-[50%] h-[50%] rounded-full bg-primary/10 blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] rounded-full bg-tertiary-container/10 blur-[150px]"></div>
+</div>
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-64 h-20 bg-surface-container/30 backdrop-blur-md border-b border-white/5 shadow-sm flex items-center justify-between px-margin-desktop w-[calc(100%-16rem)] z-40">
+<div class="flex items-center gap-6">
+<h2 class="font-headline-lg text-headline-lg tracking-tighter text-on-surface">IntelliPlant AI: Unified Asset Brain</h2>
+<div class="h-6 w-px bg-white/10 mx-2 hidden lg:block"></div>
+<div class="hidden lg:flex items-center gap-4 text-on-surface-variant font-label-mono text-label-mono bg-surface-container-low px-4 py-2 rounded-lg border border-white/5">
+<span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-primary glow-cyan"></span> Documents Indexed: 1450</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant mx-1"></span>
+<span class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-secondary glow-cyan" style="box-shadow: 0 0 10px rgba(78,222,163,0.4)"></span> Agents Active: 4</span>
+</div>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<button class="p-2 rounded-full hover:text-secondary hover:bg-surface-variant/30 transition-colors cursor-pointer">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:text-secondary hover:bg-surface-variant/30 transition-colors cursor-pointer">
+<span class="material-symbols-outlined">memory</span>
+</button>
+<button class="p-2 rounded-full hover:text-secondary hover:bg-surface-variant/30 transition-colors cursor-pointer">
+<span class="material-symbols-outlined">description</span>
+</button>
+</div>
+</header>
+<!-- Content Area -->
+<div class="flex-1 mt-20 p-gutter flex gap-gutter overflow-hidden relative z-10">
+<!-- Center Chat Interface (Knowledge Copilot) -->
+<div class="flex-1 flex flex-col glass-card rounded-xl overflow-hidden">
+<div class="px-6 py-4 border-b border-white/5 bg-surface-container-low/50 flex justify-between items-center">
+<h3 class="font-headline-lg text-[20px] text-on-surface">Knowledge Copilot</h3>
+<div class="flex items-center gap-2">
+<span class="flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-2 w-2 rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<span class="font-label-mono text-label-mono text-primary">System Ready</span>
+</div>
+</div>
+<div id="chat-container" class="flex-1 overflow-y-auto p-6 space-y-6 scroll-smooth">
+<!-- User Message -->
+<div class="flex justify-end">
+<div class="max-w-[80%] bg-surface-container-highest/60 backdrop-blur-md rounded-2xl rounded-tr-sm px-6 py-4 border border-white/5">
+<p class="font-body-md text-on-surface">Provide failure history and root cause analysis for Pump P-301A.</p>
+<span class="font-label-mono text-[10px] text-on-surface-variant mt-2 block text-right opacity-60">10:42 AM</span>
+</div>
+</div>
+<!-- AI Response -->
+<div class="flex justify-start">
+<div class="max-w-[90%] glass-modal rounded-2xl rounded-tl-sm px-6 py-5 shadow-lg relative">
+<!-- Confidence Badge -->
+<div class="absolute -top-3 -right-3 bg-secondary-container text-on-secondary-container font-label-mono text-label-mono px-3 py-1 rounded-full border border-secondary flex items-center gap-1 shadow-[0_0_15px_rgba(0,165,114,0.3)]">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                                Confidence Score: 85%
+                            </div>
+<div class="flex items-center gap-3 mb-4">
+<div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 glow-cyan">
+<span class="material-symbols-outlined text-primary text-[18px]">psychology</span>
+</div>
+<span class="font-headline-lg text-[16px] text-primary">IntelliPlant Analysis</span>
+</div>
+<div class="space-y-4 font-body-md text-on-surface-variant text-[15px] leading-relaxed">
+<p>Analysis complete for <strong class="text-on-surface font-semibold bg-surface-container px-1 py-0.5 rounded">Pump P-301A</strong> based on historical telemetry and maintenance logs spanning 24 months.</p>
+<div class="bg-surface-container-low/50 border border-white/5 rounded-lg p-4">
+<h4 class="font-label-mono text-primary mb-2 text-[12px] uppercase tracking-wider border-b border-white/5 pb-2">Failure Summary</h4>
+<ul class="space-y-2">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-error text-[16px] mt-0.5">warning</span>
+<span><strong>Primary Failure Mode:</strong> Bearing seizure due to localized lubrication starvation.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[16px] mt-0.5">history</span>
+<span><strong>Frequency:</strong> 3 documented events in the last 18 months.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[16px] mt-0.5">analytics</span>
+<span><strong>Root Cause:</strong> High-frequency vibration resonance during startup sequence degrading the secondary seal over time.</span>
+</li>
+</ul>
+</div>
+<div class="flex flex-wrap gap-2 pt-2">
+<div class="inline-flex items-center gap-1 bg-surface-container-highest px-3 py-1.5 rounded-full border border-outline-variant hover:border-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[14px] text-primary">description</span>
+<span class="font-label-mono text-[11px] text-on-surface">Doc: Maint_Log_P301A_2023.pdf</span>
+</div>
+<div class="inline-flex items-center gap-1 bg-surface-container-highest px-3 py-1.5 rounded-full border border-outline-variant hover:border-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[14px] text-secondary">sensors</span>
+<span class="font-label-mono text-[11px] text-on-surface">Sensor: VIB_301A_XY</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Input Area -->
+<div class="p-4 border-t border-white/5 bg-surface-container-low/30 backdrop-blur-md">
+<div class="relative flex items-center">
+<input id="chat-input" class="w-full bg-surface-container-highest/50 border border-outline-variant rounded-xl py-4 pl-5 pr-14 text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/50 transition-all font-body-md shadow-inner" placeholder="Query plant knowledge, request analytics, or ask about assets..." type="text"/>
+<button id="chat-btn" class="absolute right-2 p-2 bg-primary text-on-primary rounded-lg hover:bg-primary-container transition-colors shadow-[0_0_15px_rgba(6,182,212,0.3)]">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Right Panel (Agent Execution Trace) -->
+<div class="w-80 lg:w-96 terminal-panel rounded-xl border-l-2 border-primary border-t border-r border-b border-white/5 flex flex-col overflow-hidden relative shadow-2xl">
+<!-- Scanline effect overlay -->
+<div class="absolute inset-0 pointer-events-none bg-[linear-gradient(rgba(255,255,255,0)_50%,rgba(0,0,0,0.1)_50%)] bg-[length:100%_4px] opacity-20 z-0"></div>
+<div class="px-4 py-3 border-b border-white/10 bg-[#0b0e14]/90 flex justify-between items-center relative z-10">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[16px]">terminal</span>
+<h3 class="font-label-mono text-[13px] text-outline uppercase tracking-widest">Agent Trace</h3>
+</div>
+<div class="flex gap-1.5">
+<div class="w-2.5 h-2.5 rounded-full bg-error/50"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-tertiary/50"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-secondary/50"></div>
+</div>
+</div>
+<div class="flex-1 p-4 overflow-y-auto terminal-scroll font-label-mono text-[12px] space-y-3 relative z-10">
+<div class="opacity-70 flex gap-3">
+<span class="text-outline shrink-0">[10:42:01]</span>
+<span class="text-primary">Sys: Initializing query pipeline...</span>
+</div>
+<div class="flex gap-3">
+<span class="text-outline shrink-0">[10:42:02]</span>
+<div class="text-on-surface-variant">
+<span class="text-tertiary-container font-semibold">&gt; Knowledge Agent:</span>
+<span>Searching Corpus...</span>
+<div class="text-[10px] text-outline mt-1 pl-2 border-l border-white/10">
+                                Matching tags: [Pump P-301A], [Failure], [Root Cause]
+                                <br/>Found 14 relevant documents.
+                            </div>
+</div>
+</div>
+<div class="flex gap-3">
+<span class="text-outline shrink-0">[10:42:04]</span>
+<div class="text-on-surface-variant">
+<span class="text-secondary font-semibold">&gt; Telemetry Agent:</span>
+<span>Fetching Sensor Data...</span>
+<div class="text-[10px] text-outline mt-1 pl-2 border-l border-white/10">
+                                Accessing historian DB... 
+                                <br/>Timeframe: T-24M to Present.
+                                <br/><span class="text-secondary/70">Data aligned.</span>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<span class="text-outline shrink-0">[10:42:07]</span>
+<div class="text-on-surface-variant">
+<span class="text-[#a855f7] font-semibold">&gt; Analysis Agent:</span>
+<span>Cross-referencing Manuals...</span>
+<div class="text-[10px] text-outline mt-1 pl-2 border-l border-white/10">
+                                Applying NLP model to vendor specs.
+                                <br/>Identified vibration threshold anomaly.
+                            </div>
+</div>
+</div>
+<div class="flex gap-3 animate-pulse">
+<span class="text-outline shrink-0">[10:42:09]</span>
+<div class="text-on-surface-variant">
+<span class="text-[#eab308] font-semibold">&gt; Compliance Agent:</span>
+<span>Verifying Safety Protocols...</span>
+</div>
+</div>
+<!-- Blinking cursor -->
+<div class="mt-4 flex">
+<span class="text-primary">_</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const input = document.getElementById('chat-input');
+    const btn = document.getElementById('chat-btn');
+    const container = document.getElementById('chat-container');
+
+    async function sendMessage() {
+        const text = input.value.trim();
+        if(!text) return;
+        
+        // Append user msg
+        const userHtml = `<div class="flex justify-end">
+            <div class="max-w-[80%] bg-surface-container-highest/60 backdrop-blur-md rounded-2xl rounded-tr-sm px-6 py-4 border border-white/5">
+                <p class="font-body-md text-on-surface">${text}</p>
+            </div>
+        </div>`;
+        container.insertAdjacentHTML('beforeend', userHtml);
+        input.value = '';
+        container.scrollTop = container.scrollHeight;
+        
+        // Append loading
+        const loadId = 'load-' + Date.now();
+        const loadHtml = `<div id="${loadId}" class="flex justify-start">
+            <div class="max-w-[90%] glass-modal rounded-2xl rounded-tl-sm px-6 py-5 shadow-lg relative">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 glow-cyan animate-pulse">
+                        <span class="material-symbols-outlined text-primary text-[18px]">psychology</span>
+                    </div>
+                    <span class="font-headline-lg text-[16px] text-primary animate-pulse">Agent is thinking...</span>
+                </div>
+            </div>
+        </div>`;
+        container.insertAdjacentHTML('beforeend', loadHtml);
+        container.scrollTop = container.scrollHeight;
+
+        try {
+            const res = await fetch('/api/chat', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({query: text})
+            });
+            const data = await res.json();
+            
+            document.getElementById(loadId).remove();
+            
+            let sourcesHtml = '';
+            if(data.sources && data.sources.length > 0) {
+                sourcesHtml = '<div class="flex flex-wrap gap-2 pt-2 mt-4">' + data.sources.map(s => `
+                    <div class="inline-flex items-center gap-1 bg-surface-container-highest px-3 py-1.5 rounded-full border border-outline-variant hover:border-primary transition-colors cursor-pointer">
+                        <span class="material-symbols-outlined text-[14px] text-primary">description</span>
+                        <span class="font-label-mono text-[11px] text-on-surface">${s}</span>
+                    </div>`).join('') + '</div>';
+            }
+
+            // Append AI response
+            const aiHtml = `<div class="flex justify-start">
+                <div class="max-w-[90%] glass-modal rounded-2xl rounded-tl-sm px-6 py-5 shadow-lg relative">
+                    <div class="absolute -top-3 -right-3 bg-secondary-container text-on-secondary-container font-label-mono text-label-mono px-3 py-1 rounded-full border border-secondary flex items-center gap-1 shadow-[0_0_15px_rgba(0,165,114,0.3)]">
+                        <span class="material-symbols-outlined text-[14px]">check_circle</span> Confidence: ${data.confidence}%
+                    </div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 glow-cyan">
+                            <span class="material-symbols-outlined text-primary text-[18px]">psychology</span>
+                        </div>
+                        <span class="font-headline-lg text-[16px] text-primary">IntelliPlant AI</span>
+                    </div>
+                    <div class="space-y-4 font-body-md text-on-surface-variant text-[15px] leading-relaxed">
+                        ${data.response.replace(/\n/g, '<br/>')}
+                        ${sourcesHtml}
+                    </div>
+                </div>
+            </div>`;
+            container.insertAdjacentHTML('beforeend', aiHtml);
+            container.scrollTop = container.scrollHeight;
+        } catch(e) {
+            console.error(e);
+            document.getElementById(loadId).remove();
+        }
+    }
+
+    btn.addEventListener('click', sendMessage);
+    input.addEventListener('keypress', (e) => {
+        if(e.key === 'Enter') sendMessage();
+    });
+});
+</script>
+</body>
+</html>
