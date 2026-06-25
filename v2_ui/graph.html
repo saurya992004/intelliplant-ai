@@ -127,7 +127,7 @@
 </head>
 <body class="bg-[#0b1326] bg-background text-on-surface min-h-screen overflow-hidden font-body-md selection:bg-primary-container selection:text-on-primary-container">
 <!-- 3D Background Canvas -->
-<div class="fixed inset-0 z-0">
+<div id="3d-graph" class="fixed inset-0 z-0">
 
 <!-- Overlay gradient to ensure text readability -->
 <div class="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-background/80 pointer-events-none"></div>
@@ -375,4 +375,70 @@
             background: rgba(76, 215, 246, 0.5);
         }
     </style>
-</body></html>
+
+    <!-- 3D Force Graph Library -->
+    <script src="https://unpkg.com/3d-force-graph"></script>
+    <script>
+        const nodes = [
+            { id: "Pump P-301A", group: 1, val: 20 },
+            { id: "Maintenance Log 2023", group: 2, val: 5 },
+            { id: "Vibration Sensor XY", group: 3, val: 5 },
+            { id: "OISD-154 Standard", group: 4, val: 8 },
+            { id: "Bearing Assembly", group: 5, val: 10 },
+            { id: "Work Order #8821", group: 2, val: 3 },
+            { id: "John Doe (Technician)", group: 6, val: 5 },
+            { id: "Lubrication Schedule", group: 2, val: 4 },
+            { id: "Compressor C-102", group: 1, val: 15 },
+            { id: "Temperature Sensor Z", group: 3, val: 5 },
+            { id: "Motor M-405", group: 1, val: 12 },
+            { id: "Failure Report 2022", group: 2, val: 5 },
+            { id: "ISO 9001 Compliance", group: 4, val: 8 },
+            { id: "Jane Smith (Supervisor)", group: 6, val: 5 }
+        ];
+
+        for(let i=0; i<30; i++) {
+            nodes.push({id: "Sub-Component " + i, group: Math.floor(Math.random()*6)+1, val: 2 + Math.random()*4});
+        }
+
+        const links = [
+            { source: "Pump P-301A", target: "Maintenance Log 2023" },
+            { source: "Pump P-301A", target: "Vibration Sensor XY" },
+            { source: "Pump P-301A", target: "Bearing Assembly" },
+            { source: "Maintenance Log 2023", target: "Work Order #8821" },
+            { source: "Work Order #8821", target: "John Doe (Technician)" },
+            { source: "Pump P-301A", target: "OISD-154 Standard" },
+            { source: "Bearing Assembly", target: "Lubrication Schedule" },
+            { source: "Compressor C-102", target: "Temperature Sensor Z" },
+            { source: "Motor M-405", target: "Failure Report 2022" },
+            { source: "Failure Report 2022", target: "ISO 9001 Compliance" },
+            { source: "Jane Smith (Supervisor)", target: "Work Order #8821" }
+        ];
+
+        for(let i=0; i<40; i++) {
+            links.push({
+                source: nodes[Math.floor(Math.random()*nodes.length)].id,
+                target: nodes[Math.floor(Math.random()*nodes.length)].id
+            });
+        }
+
+        const Graph = ForceGraph3D()
+          (document.getElementById('3d-graph'))
+            .graphData({ nodes, links })
+            .nodeLabel('id')
+            .nodeAutoColorBy('group')
+            .linkDirectionalParticles(2)
+            .linkDirectionalParticleSpeed(0.01)
+            .backgroundColor('#0b1326')
+            .nodeRelSize(4);
+            
+        let angle = 0;
+        setInterval(() => {
+          Graph.cameraPosition({
+            x: 200 * Math.sin(angle),
+            z: 200 * Math.cos(angle)
+          });
+          angle += Math.PI / 1000;
+        }, 15);
+    </script>
+    </body>
+    </html>

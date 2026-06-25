@@ -344,4 +344,34 @@
 </section>
 </main>
 </div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const searchInput = document.querySelector('input[placeholder="Search insights..."]');
+    if(searchInput) {
+        searchInput.addEventListener('keypress', async (e) => {
+            if(e.key === 'Enter' && searchInput.value) {
+                try {
+                    document.querySelector('.glow-text-amber').textContent = '...';
+                    const res = await fetch('/api/maintenance', {
+                        method: 'POST',
+                        headers: {'Content-Type': 'application/json'},
+                        body: JSON.stringify({equipment_tag: searchInput.value})
+                    });
+                    const data = await res.json();
+                    if(data.analysis) {
+                        const targetArea = document.querySelector('.grid.grid-cols-1.md\\:grid-cols-3.gap-6');
+                        if (targetArea) {
+                            targetArea.innerHTML = `<div class="glass-card rounded-xl p-6 col-span-3 border-l-4 border-[#f59e0b]"><h3 class="text-[#f59e0b] font-bold mb-4">LangGraph Analysis Complete</h3><div style="white-space:pre-wrap; font-family:monospace; line-height:1.6;" class="text-sm text-on-surface">` + data.analysis.replace(/\*\*/g, '') + `</div></div>`;
+                        }
+                        const title = document.querySelector('h2.font-headline-lg-mobile');
+                        if (title) title.textContent = "Maintenance Intelligence: " + searchInput.value;
+                    }
+                } catch(err) {
+                    console.error("Error fetching analysis", err);
+                }
+            }
+        });
+    }
+});
+</script>
 </body></html>

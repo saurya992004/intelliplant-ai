@@ -1,0 +1,9 @@
+# .gitignore
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+chroma_db/
+.streamlit/
+*.log
